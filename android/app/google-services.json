@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "791326687455",
+    "project_id": "happytailz",
+    "storage_bucket": "happytailz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791326687455:android:8b954549c4ea4e7cfde96a",
+        "android_client_info": {
+          "package_name": "com.pro.happy_tailz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGzefml8g0JOe_eEYWrDzOb82iOrlF3ZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
